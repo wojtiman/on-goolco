@@ -10,6 +10,8 @@ A native macOS photo editor with film-inspired looks, precise masks and Claude b
 - **Retouching and backgrounds**: spot removal, skin cleanup, background replacement
 - **Film scans**: faded slide restoration, dust removal, mount cropping
 - **Claude**: ask for changes in plain language, search photos by description, keep a series consistent
+- **Compare**: turn any panel section off with one click, before/after split, side by side
+- **Keyboard**: rating, tools and zoom from the keyboard, with a searchable shortcut list (⌘/)
 - **Workflow**: culling, albums, tethered capture (beta), client galleries, detailed export options, photo on a second display
 
 Your original files are never changed.
